@@ -28,7 +28,7 @@ jobs:
           }
       - name: tests
         run: |
-          pytest --junitxml=test-resulsts.xml
+          pytest --junitxml=test-results.xml
 
       - name: Upload test results
         if : always()
